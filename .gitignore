@@ -1,0 +1,40 @@
+# ===== Keil MDK 编译中间文件 =====
+*.o
+*.d
+*.crf
+*.iex
+*.htm
+*.dep
+*.lst
+*.lnp
+*.map
+*.axf
+*.sct
+*.tra
+*.bak
+*.plg
+*.dbgconf
+JLinkLog.txt
+
+# ===== 固件产物（含嵌入密钥，勿上传）=====
+*.hex
+*.bin
+*.elf
+
+# ===== Keil 编译输出目录 =====
+L051C8T6_V1.4_CubeMX/MDK-ARM/L051C8T6_V1.4_CubeMX/
+L051C8T6_V1.4_CubeMX/MDK-ARM/DebugConfig/
+
+# ===== Keil 用户级配置（含本地用户名 / 调试器信息）=====
+*.uvguix.*
+*.uvoptx
+*.scvd
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+desktop.ini
+.DS_Store
